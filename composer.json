@@ -1,0 +1,60 @@
+{
+    "name": "numanrki/bank-alfalah",
+    "description": "Bank Alfalah (Alfa) Payment Gateway SDK for PHP & Laravel. Supports Credit/Debit Card, Alfa Wallet, JazzCash, Raast QR, BNPL, Bank Account, and Card on Delivery.",
+    "keywords": [
+        "bank-alfalah",
+        "payment-gateway",
+        "pakistan",
+        "alfa",
+        "laravel",
+        "php",
+        "jazzcash",
+        "raast",
+        "bnpl",
+        "credit-card",
+        "alfa-wallet",
+        "alfalah",
+        "payment",
+        "ecommerce"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Numan",
+            "homepage": "https://github.com/numanrki"
+        }
+    ],
+    "homepage": "https://github.com/numanrki/bank-alfalah-payment-gateway",
+    "require": {
+        "php": ">=8.0",
+        "ext-openssl": "*",
+        "ext-json": "*",
+        "ext-curl": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0|^10.0|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Numanrki\\BankAlfalah\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Numanrki\\BankAlfalah\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Numanrki\\BankAlfalah\\Laravel\\AlfaServiceProvider"
+            ],
+            "aliases": {
+                "BankAlfalah": "Numanrki\\BankAlfalah\\Laravel\\Facades\\BankAlfalah"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
